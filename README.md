@@ -1,10 +1,8 @@
 # Projeto 2: Simulador de Gerenciamento de Memória Virtual
 
 **Disciplina:** Sistemas Operacionais
-**Professor:** Thiago M. Paixão
-**Email:** thiago.paixao@unirio.br
-**Início:** 27 de Outubro de 2025
-**Entrega:** 24 de Novembro de 2025 (4 semanas)
+**Professor:** Lucas Figueiredo
+**Email:** lucas.figueiredo@mackenzie.br
 
 ## Descrição
 
